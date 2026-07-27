@@ -1,0 +1,35 @@
+# IDE / editor
+.vscode/
+.DS_Store
+
+# Third-party library (large cmake build cache)
+ggnn/
+
+# Raw physics detector data (binary, large)
+extra_data/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.pyd
+
+# SLURM job output
+*.out
+*.err
+
+# Compiled CUDA artifacts
+*.o
+*.a
+*.lib
+
+# Temporary git backup dirs (created during nested-repo handling)
+.git_backup/
+**/.git_backup/
+
+# Large physics dataset files
+FastGraph-Plotting/workspace/data/

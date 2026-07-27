@@ -1,0 +1,15 @@
+3,100000,40,faiss_gpu,,not_installed
+3,100000,40,ggnn,858.9741066098213,ok
+3,100000,40,cuvs_cagra,,not_installed
+3,500000,40,faiss_gpu,,not_installed
+3,500000,40,ggnn,4155.85246309638,ok
+3,500000,40,cuvs_cagra,,not_installed
+3,1000000,40,faiss_gpu,,not_installed
+3,1000000,40,ggnn,9295.522816479206,ok
+3,1000000,40,cuvs_cagra,,not_installed
+3,1500000,40,faiss_gpu,,not_installed
+3,1500000,40,ggnn,15546.382436528802,ok
+3,1500000,40,cuvs_cagra,,not_installed
+3,2000000,40,faiss_gpu,,not_installed
+3,2000000,40,ggnn,28374.746097251773,ok
+3,2000000,40,cuvs_cagra,,not_installed

@@ -1,0 +1,18 @@
+name: fastgraphFGT
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - setuptools>=65
+  - wheel>=0.43.0
+  - pip:
+      - matplotlib
+      - seaborn
+      - tensorflow
+      - tensorflow-datasets
+      - array_record
+      - hnswlib
+      - faiss-cpu
+      - annoy
+      - scann
