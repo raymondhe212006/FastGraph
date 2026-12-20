@@ -11,7 +11,7 @@ FastGraphCompute was created by Jan Kieseler, Ayman Ratey, Shah Rukh Qasim and c
 ## What we worked on
 
 - **Autograd integration** (`binned_knn_autograd_kernel.cpp`): binning, sorting, search and index mapping in one C++ `torch::autograd::Function`, with a backward pass that calls the gradient kernels.
-- **Kernel changes** (`binned_select_knn_cuda_kernel.cu`, `binned_select_knn_grad_cuda_kernel.cu`): 64-bit indexing, bounds and input checks, and launch-error checks in the existing search and gradient kernels.
+- **Kernel changes** (`binned_select_knn_cuda_kernel.cu`, `binned_select_knn_grad_cuda_kernel.cu`, `bin_by_coordinates_cuda_kernel.cu`, `index_replacer_cuda_kernel.cu`): 64-bit indexing in the existing search, gradient, binning and index-replacement kernels, with added bounds, input and launch-error checks.
 - **Tests** (`tests/`): extended coverage of binning, kNN search and the GNN layers.
 - **Benchmarks** (`FastGraph-Plotting/`): drivers, run configurations and plots comparing the library with FAISS, ScaNN, HNSWLib, Annoy and GGNN.
 
